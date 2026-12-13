@@ -12,6 +12,7 @@
   "dependencies": {
     "@deck.gl/geo-layers": "^9.0.0",
     "@deck.gl/mapbox": "^9.0.0",
+    "@vercel/analytics": "^2.0.1",
     "deck.gl": "^9.0.0",
     "h3-js": "^4.1.0",
     "katex": "^0.19.1",
